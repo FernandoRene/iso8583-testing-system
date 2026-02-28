@@ -1,0 +1,336 @@
+# ==========================================
+# GITIGNORE MONOREPO - ISO 8583 Testing System
+# ==========================================
+# Backend: Spring Boot + Java 17 + Maven
+# Frontend: React 18
+# ==========================================
+
+# ==========================================
+# BACKEND - JAVA / MAVEN / SPRING BOOT
+# ==========================================
+
+# Maven
+iso8583-backend/target/
+iso8583-backend/.mvn/
+iso8583-backend/mvnw
+iso8583-backend/mvnw.cmd
+
+# Archivos compilados Java
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+
+# Logs backend
+iso8583-backend/logs/
+iso8583-backend/*.log
+iso8583-backend/*.log.*
+
+# Log compreso
+*.gz
+
+# Archivos temporales Maven
+iso8583-backend/pom.xml.tag
+iso8583-backend/pom.xml.releaseBackup
+iso8583-backend/pom.xml.versionsBackup
+iso8583-backend/pom.xml.next
+iso8583-backend/release.properties
+iso8583-backend/dependency-reduced-pom.xml
+iso8583-backend/buildNumber.properties
+iso8583-backend/.mvn/timing.properties
+iso8583-backend/.mvn/wrapper/maven-wrapper.jar
+
+# Spring Boot
+iso8583-backend/HELP.md
+iso8583-backend/.springBeans
+iso8583-backend/.sts4-cache/
+
+# ==========================================
+# FRONTEND - REACT / NPM
+# ==========================================
+
+# Dependencias Node
+iso8583-frontend/node_modules/
+iso8583-frontend/package-lock.json
+iso8583-frontend/yarn.lock
+iso8583-frontend/pnpm-lock.yaml
+
+# Build de producción
+iso8583-frontend/build/
+iso8583-frontend/dist/
+
+# Logs frontend
+iso8583-frontend/npm-debug.log*
+iso8583-frontend/yarn-debug.log*
+iso8583-frontend/yarn-error.log*
+iso8583-frontend/lerna-debug.log*
+iso8583-frontend/.pnpm-debug.log*
+
+# Testing coverage
+iso8583-frontend/coverage/
+
+# Archivos temporales
+iso8583-frontend/.cache/
+iso8583-frontend/.parcel-cache/
+iso8583-frontend/.vite/
+
+# ==========================================
+# DATOS Y CONFIGURACIÓN SENSIBLE
+# ==========================================
+
+# Variables de entorno (NUNCA SUBIR)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+iso8583-backend/.env
+iso8583-frontend/.env
+
+# Datos persistentes
+iso8583-backend/data/logs/*
+iso8583-backend/data/templates/*
+!backend/data/templates/.gitkeep
+iso8583-backend/data/reports/*
+!backend/data/reports/.gitkeep
+
+# Logs del sistema
+*.log
+logs/
+*.log.*
+
+# ==========================================
+# TESTING
+# ==========================================
+
+# Reportes Allure
+testing/allure-results/
+testing/allure-report/
+backend/allure-results/
+backend/allure-report/
+
+# Coverage reports
+testing/coverage/
+backend/coverage/
+frontend/coverage/
+
+# Archivos temporales de testing
+*.tmp
+*.temp
+
+# ==========================================
+# DOCKER
+# ==========================================
+
+# No ignorar Dockerfiles (estos SÍ deben subirse)
+!Dockerfile
+!docker-compose.yml
+
+# Volúmenes Docker persistentes
+docker-volumes/
+.docker/
+
+# ==========================================
+# IDEs Y EDITORES
+# ==========================================
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+.idea_modules/
+
+# Eclipse
+.project
+.classpath
+.settings/
+.metadata/
+*.launch
+*.pydevproject
+.cproject
+.buildpath
+
+# NetBeans
+nbproject/private/
+nbbuild/
+nbdist/
+.nb-gradle/
+
+# Visual Studio Code
+.vscode/
+*.code-workspace
+.history/
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+.vim/
+
+# ==========================================
+# SISTEMAS OPERATIVOS
+# ==========================================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# ==========================================
+# ARCHIVOS TEMPORALES Y BACKUPS
+# ==========================================
+
+# Archivos temporales
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+
+# Backups
+*.backup
+*.old
+*.orig
+
+# ==========================================
+# DOCUMENTACIÓN GENERADA
+# ==========================================
+
+# Javadoc generado
+backend/javadoc/
+backend/target/site/
+
+# Compilados
+target/
+.idea/
+
+# BlueJ files
+*.ctxt
+
+# Documentación JSDoc
+frontend/jsdoc/
+
+# ==========================================
+# CERTIFICADOS Y CLAVES (SEGURIDAD)
+# ==========================================
+
+# Certificados SSL
+*.pem
+*.key
+*.crt
+*.cer
+*.p12
+*.jks
+*.keystore
+
+# Claves privadas
+*.ppk
+id_rsa
+id_dsa
+
+# ==========================================
+# DATOS DE PRUEBA SENSIBLES
+# ==========================================
+
+# NO subir dumps de base de datos
+*.sql
+*.dump
+*.sqlite
+*.db
+
+# NO subir archivos con datos reales
+*_REAL.json
+*_PRODUCTION.json
+*_PROD.json
+
+# ==========================================
+# OTROS
+# ==========================================
+
+# Archivos comprimidos grandes
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
+*.iso
+
+# Archivos de configuración local
+local.properties
+application-local.properties
+application-local.yml
+
+# ==========================================
+# EXCEPCIONES (Archivos que SÍ deben subirse)
+# ==========================================
+
+# Estos archivos SÍ deben estar en Git:
+!.gitignore
+!.gitkeep
+!.env.example
+!backend/.env.example
+!frontend/.env.example
+!README.md
+!backend/README.md
+!frontend/README.md
+!docker-compose.yml
+!Dockerfile
+!backend/Dockerfile
+!frontend/Dockerfile
+!pom.xml
+!package.json
+
+# Estructura de carpetas vacías (mantener con .gitkeep)
+!backend/data/logs/.gitkeep
+!backend/data/templates/.gitkeep
+!backend/data/reports/.gitkeep
+
+# ==========================================
+# NOTAS IMPORTANTES
+# ==========================================
+#
+# 1. NUNCA subir archivos .env con credenciales reales
+#    - Usar .env.example como template
+#
+# 2. NUNCA subir node_modules/ ni target/
+#    - Se regeneran con: npm install (frontend)
+#    - Se regeneran con: mvn clean install (backend)
+#
+# 3. NUNCA subir logs con datos reales de clientes
+#    - Los logs deben tener PANs sanitizados (enmascarados)
+#
+# 4. Archivos .gitkeep sirven para mantener carpetas vacías en Git
+#
+# 5. Para verificar qué archivos Git está trackeando:
+#    git ls-files
+#
+# 6. Para ver qué archivos están siendo ignorados:
+#    git status --ignored
+#
+# ==========================================
