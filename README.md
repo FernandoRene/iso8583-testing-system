@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 **Proyecto:** Sistema Full Stack de Simulación y Testing ISO 8583  
 **Estudiante:** Fernando Rene Llusco Blanco  
 
@@ -112,3 +113,7 @@ cd ../frontend
 npm install
 # ✅ Debe descargar node_modules
 ```
+=======
+# iso8583-testing-system
+Project testing simulator messages iso 8583 full stack
+>>>>>>> f9a47cf88680e194572c94907f7c2a168710a112
