@@ -1,0 +1,120 @@
+{
+  "id" : "balance-universal",
+  "name" : "Balance Universal",
+  "description" : "Template creado desde Custom Builder",
+  "category" : "CUSTOM",
+  "transactionType" : "CUSTOM",
+  "processingCode" : "301000",
+  "fields" : {
+    "0" : {
+      "fieldNumber" : 0,
+      "value" : "0200",
+      "behavior" : "STATIC",
+      "generationRule" : null,
+      "editable" : true,
+      "description" : null
+    },
+    "2" : {
+      "fieldNumber" : 2,
+      "value" : "4000000000000002",
+      "behavior" : "STATIC",
+      "generationRule" : null,
+      "editable" : true,
+      "description" : null
+    },
+    "3" : {
+      "fieldNumber" : 3,
+      "value" : "301000",
+      "behavior" : "STATIC",
+      "generationRule" : null,
+      "editable" : true,
+      "description" : null
+    },
+    "7" : {
+      "fieldNumber" : 7,
+      "value" : "0124221329",
+      "behavior" : "STATIC",
+      "generationRule" : null,
+      "editable" : true,
+      "description" : null
+    },
+    "11" : {
+      "fieldNumber" : 11,
+      "value" : "019261",
+      "behavior" : "STATIC",
+      "generationRule" : null,
+      "editable" : true,
+      "description" : null
+    },
+    "12" : {
+      "fieldNumber" : 12,
+      "value" : "221329",
+      "behavior" : "STATIC",
+      "generationRule" : null,
+      "editable" : true,
+      "description" : null
+    },
+    "13" : {
+      "fieldNumber" : 13,
+      "value" : "0124",
+      "behavior" : "STATIC",
+      "generationRule" : null,
+      "editable" : true,
+      "description" : null
+    },
+    "22" : {
+      "fieldNumber" : 22,
+      "value" : "051",
+      "behavior" : "STATIC",
+      "generationRule" : null,
+      "editable" : true,
+      "description" : null
+    },
+    "35" : {
+      "fieldNumber" : 35,
+      "value" : "4152313854147849=99121011234567890123",
+      "behavior" : "STATIC",
+      "generationRule" : null,
+      "editable" : true,
+      "description" : null
+    },
+    "37" : {
+      "fieldNumber" : 37,
+      "value" : "112405189091",
+      "behavior" : "STATIC",
+      "generationRule" : null,
+      "editable" : true,
+      "description" : null
+    },
+    "41" : {
+      "fieldNumber" : 41,
+      "value" : "TERM0001",
+      "behavior" : "STATIC",
+      "generationRule" : null,
+      "editable" : true,
+      "description" : null
+    },
+    "42" : {
+      "fieldNumber" : 42,
+      "value" : "MERCHANT001",
+      "behavior" : "STATIC",
+      "generationRule" : null,
+      "editable" : true,
+      "description" : null
+    },
+    "102" : {
+      "fieldNumber" : 102,
+      "value" : "10",
+      "behavior" : "STATIC",
+      "generationRule" : null,
+      "editable" : true,
+      "description" : null
+    }
+  },
+  "metadata" : { },
+  "predefined" : false,
+  "createdAt" : [ 2026, 1, 24, 22, 14, 57, 211248400 ],
+  "updatedAt" : [ 2026, 1, 24, 22, 49, 40, 199619200 ],
+  "author" : null,
+  "usageCount" : 2
+}
