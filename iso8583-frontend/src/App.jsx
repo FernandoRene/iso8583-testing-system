@@ -68,7 +68,6 @@ function Layout() {
                   ISO8583 Testing
                 </h1>
                 <p className="text-xs text-gray-500 dark:text-gray-400">
-                  Universidad Unión Bolivariana
                 </p>
               </div>
             )}

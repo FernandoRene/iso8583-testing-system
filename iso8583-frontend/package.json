@@ -1,7 +1,7 @@
 {
   "name": "iso8583-testing-frontend",
   "version": "1.0.0",
-  "description": "Frontend React para Framework de Testing Automatizado ISO8583 - Universidad Unión Bolivariana",
+  "description": "Frontend React para Framework de Testing Automatizado ISO8583",
   "type": "module",
   "scripts": {
     "dev": "vite",

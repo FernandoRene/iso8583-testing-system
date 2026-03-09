@@ -104,14 +104,42 @@ ls frontend/node_modules/
 
 ```bash
 # Backend
-cd backend
+cd iso8583-backend
 mvn clean install
 # ✅ Debe descargar dependencias y compilar
 
 # Frontend
-cd ../frontend
+cd ../iso8583-frontend
 npm install
 # ✅ Debe descargar node_modules
+```
+
+### **Test 3: Compilar los proyectos**
+
+```bash
+# Backend
+cd iso8583-backend
+mvn clean compile
+# ✅ Debe terminar el build en Success
+
+# Frontend
+cd ../iso8583-frontend
+npm npm run build
+# ✅ Debe terminar el build sin errores
+```
+
+### **Test 4: Ejecutar los proyectos**
+
+```bash
+# Backend
+cd iso8583-backend
+mvn spring-boot:run
+# ✅ Debe ejecutarse y mostrar las url
+
+# Frontend
+cd ../iso8583-frontend
+npm npm run dev
+# ✅ Debe ejecutarse y mostrar la URL de acceso
 ```
 =======
 # iso8583-testing-system
