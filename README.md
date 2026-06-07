@@ -4,7 +4,7 @@
 
 
 #### **Introducción**
-Descripción del Sistema Full Stack de Simulación y Testing ISO 8583 orientado a reducir tiempos de validación de transacciones con tarjetas de débito en Banco Ganadero S.A.
+Descripción del Sistema Full Stack de Simulación y Testing ISO 8583 orientado a reducir tiempos de validación de transacciones con tarjetas de débito.
 
 #### **Objetivos del Proyecto**
 - Desarrollar herramienta de testing automatizado para 7 tipos transaccionales
